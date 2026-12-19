@@ -1,8 +1,8 @@
 // FX rates - written daily by GitHub Actions
 // EUR as base: how many EUR per 1 unit of foreign currency
 window.FX_RATES = {
-  GBP: 1.1926,
-  USD: 0.9336,
-  date: "2026-12-17",
+  GBP: 1.1955,
+  USD: 0.9342,
+  date: "2026-12-18",
   source: "live"
 };
